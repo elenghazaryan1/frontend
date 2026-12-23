@@ -1,0 +1,52 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Alfred",
+      "surname": "Hakobyan",
+      "salary": 900000
+    },
+    {
+      "id": "3",
+      "name": "Hayk",
+      "surname": "Grigoryan",
+      "salary": 150000
+    },
+    {
+      "id": "4",
+      "name": "Mariam",
+      "surname": "Petrosyan",
+      "salary": 125000
+    },
+    {
+      "id": "5",
+      "name": "Gevorg",
+      "surname": "Hakobyan",
+      "salary": 175000
+    },
+    {
+      "id": "6",
+      "name": "Lilit",
+      "surname": "Mkrtchyan",
+      "salary": 140000
+    },
+    {
+      "id": "7",
+      "name": "Vahan",
+      "surname": "Karapetyan",
+      "salary": 160000
+    },
+    {
+      "id": "10",
+      "name": "Sona",
+      "surname": "Mikayelyan",
+      "salary": 1000000
+    },
+    {
+      "name": "Elen",
+      "surname": "Ghazaryan",
+      "salary": 0,
+      "id": "aUw1Ahs4K6A"
+    }
+  ]
+}
