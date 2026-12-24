@@ -1,75 +1,118 @@
-# React + TypeScript + Vite
+# Small Blog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive blog application built with React and TypeScript. Users can explore blog posts, read full articles, share their own stories, and leave comments.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Home Page** — Browse all available blog posts.
+- **Post Details** — Open and read individual posts.
+- **Comments** — View comments belonging to a specific post.
+- **Add Comments** — Submit comments with username and text validation.
+- **Create Posts** — Write and publish new blog posts.
+- **Form Validation** — Required fields and whitespace validation.
+- **Responsive Design** — Optimized for desktop and mobile screens.
+- **Modern UI** — Clean editorial design with soft pink and warm neutral colors.
 
-## React Compiler
+## 🛠️ Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Axios
+- React Hook Form
+- JSON Server
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+small-blog/
+├── public/
+├── src/
+│   ├── api/
+│   │   └── axios.ts
+│   ├── assets/
+│   ├── components/
+│   │   └── Navbar.tsx
+│   ├── pages/
+│   │   ├── Home.tsx
+│   │   ├── PostDetails.tsx
+│   │   └── AddPost.tsx
+│   ├── types/
+│   │   └── index.ts
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── db.json
+├── package.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. Clone the repository
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone <your-repository-url>
 ```
+
+### 2. Navigate to the project folder
+
+```bash
+cd small-blog
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start JSON Server
+
+Open a terminal and run:
+
+```bash
+npx json-server db.json --port 3001
+```
+
+The API will be available at:
+
+`http://localhost:3001`
+
+### 5. Start the development server
+
+Open a second terminal and run:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal (usually `http://localhost:5173`).
+
+## 📌 Application Routes
+
+| Route | Description |
+|---|---|
+| `/` | Home page with all posts |
+| `/posts/:id` | Individual post and its comments |
+| `/add-post` | Create a new post |
+
+## 🔌 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/posts` | Get all posts |
+| GET | `/posts/:id` | Get a single post |
+| POST | `/posts` | Create a post |
+| GET | `/comments?postId=:id` | Get comments for a post |
+| POST | `/comments` | Add a comment |
+
+## 💾 Data Storage
+
+JSON Server is used as a mock REST API. All posts and comments are stored in the local `db.json` file.
+
+## 📄 License
+
+This project was created for educational purposes.
