@@ -1,0 +1,45 @@
+{
+  "posts": [
+    {
+      "id": "p1",
+      "title": "My First Blog Post",
+      "content": "This is my first blog post. Welcome to my blog!"
+    },
+    {
+      "id": "p2",
+      "title": "Learning React",
+      "content": "React is a JavaScript library for building user interfaces."
+    },
+    {
+      "title": "Picsart Academy vibe",
+      "content": "I really like studying. I especially enjoy Frontend development and I really like my Frontend lecturer. He is very kind and has a great sense of humor.",
+      "id": "8MKE9P5yA0Y"
+    },
+    {
+      "title": "Cinema",
+      "content": "I think cinema is one of the most beautiful ways to escape reality for a little while. 🎬 Every movie has its own world, its own emotions, and its own story to tell. Sometimes a film makes you laugh, sometimes it makes you think, and sometimes it stays in your mind for days. That's the magic of cinema. 🍿✨",
+      "id": "AgOklVtUQ0U"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "postId": "p1",
+      "username": "Anna",
+      "text": "Great post!"
+    },
+    {
+      "postId": "p1",
+      "username": "Elench",
+      "text": "amazinggggg⭐️",
+      "id": "5zmK1b5yii4"
+    },
+    {
+      "postId": "8MKE9P5yA0Y",
+      "username": "Sona",
+      "text": "I totally agree! I really enjoy studying Frontend, especially because of our amazing lecturer. Learning is so much more fun when the teacher is kind and has a great sense of humor! 😊",
+      "id": "6kuRvfJdKzs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
